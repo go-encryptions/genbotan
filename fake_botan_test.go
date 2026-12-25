@@ -29,6 +29,9 @@ func TestMain(m *testing.M) {
 			fmt.Printf("%s|%s", strings.Join(os.Args[1:], " "), in)
 		}
 	}
+	if mode == "fail" {
+		os.Exit(1)
+	}
 	os.Exit(0)
 }
 
